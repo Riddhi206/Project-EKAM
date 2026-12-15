@@ -1,0 +1,92 @@
+.brand-intro {
+  background-color: var(--bg-ivory);
+}
+
+.brand-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 6vw, 6.5rem);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .brand-intro-grid {
+    grid-template-columns: 1.02fr 1fr;
+  }
+}
+
+.brand-intro-frame {
+  aspect-ratio: 3 / 4;
+}
+
+.media-caption {
+  margin-top: 0.9rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.brand-intro-copy {
+  max-width: 540px;
+}
+
+.brand-intro-title {
+  font-size: clamp(2.4rem, 4.4vw, 3.85rem);
+  margin-top: 1.25rem;
+  margin-bottom: 1.85rem;
+}
+
+.brand-intro-title em {
+  font-style: italic;
+  color: var(--bg-burgundy);
+}
+
+.brand-intro-divider {
+  width: 56px;
+  height: 1px;
+  background-color: var(--gold-antique);
+  margin-bottom: 1.85rem;
+}
+
+.brand-intro-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  line-height: 1.5;
+  color: var(--ink-primary);
+  margin-bottom: 1.35rem;
+}
+
+.brand-intro-body {
+  font-size: 0.96rem;
+  line-height: 1.85;
+  color: var(--ink-secondary);
+  margin-bottom: 2.5rem;
+}
+
+.brand-intro-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding-top: 1.65rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.meta-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-antique);
+}
+
+.meta-value {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--ink-primary);
+}

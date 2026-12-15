@@ -1,0 +1,82 @@
+.philosophy-section {
+  background: linear-gradient(155deg, var(--bg-plum) 0%, var(--bg-burgundy) 100%);
+  color: var(--ink-ivory);
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .philosophy-grid {
+    grid-template-columns: 1fr 0.95fr;
+  }
+}
+
+.philosophy-section .philosophy-title {
+  font-size: clamp(2.5rem, 4.8vw, 4.15rem);
+  color: var(--ink-ivory);
+  margin-top: 1.2rem;
+  margin-bottom: 1.75rem;
+}
+
+.philosophy-title em {
+  font-style: italic;
+  color: var(--gold-soft);
+}
+
+.philosophy-rule {
+  width: 56px;
+  height: 1px;
+  background-color: var(--gold-soft);
+  margin-bottom: 1.85rem;
+}
+
+.philosophy-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.1vw, 1.7rem);
+  line-height: 1.48;
+  color: var(--ink-ivory);
+  margin-bottom: 1.25rem;
+}
+
+.philosophy-body {
+  font-size: 0.96rem;
+  line-height: 1.85;
+  color: rgba(250, 246, 238, 0.82);
+  max-width: 520px;
+  margin-bottom: 2.5rem;
+}
+
+.philosophy-signature {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--border-ivory);
+}
+
+.philosophy-crest {
+  color: var(--gold-soft);
+  flex-shrink: 0;
+}
+
+.philosophy-deva {
+  font-size: 1.85rem;
+  color: var(--gold-soft);
+  line-height: 1;
+}
+
+.philosophy-meaning {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  color: rgba(250, 246, 238, 0.74);
+}
+
+.philosophy-frame {
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--border-ivory);
+}

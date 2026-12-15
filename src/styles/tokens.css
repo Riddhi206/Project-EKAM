@@ -1,0 +1,40 @@
+:root {
+  /* Palette — Quiet Luxury Ivory, Champagne, Deep Burgundy, Dark Plum & Antique Gold */
+  --bg-ivory: #F8F4EC;
+  --bg-warm-white: #FCF9F3;
+  --bg-champagne: #EFE7DA;
+  --bg-champagne-deep: #E4D7C5;
+  --bg-burgundy: #541B26;
+  --bg-plum: #2E1520;
+  --bg-espresso: #1D1517;
+
+  /* Ink & Text */
+  --ink-primary: #1F1718;
+  --ink-secondary: #4D4142;
+  --ink-muted: #766866;
+  --ink-ivory: #FAF6EE;
+  --ink-champagne: #E5D9C8;
+
+  /* Accents */
+  --gold-antique: #9E7E4E;
+  --gold-soft: #C5A87A;
+  --border-hairline: rgba(31, 23, 24, 0.11);
+  --border-gold: rgba(158, 126, 78, 0.35);
+  --border-ivory: rgba(250, 246, 238, 0.22);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-devanagari: 'Noto Serif Devanagari', serif;
+
+  /* Layout */
+  --container-max: 1360px;
+  --container-narrow: 1120px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-space: clamp(5rem, 9vw, 8.5rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
