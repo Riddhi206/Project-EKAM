@@ -1,3 +1,6 @@
+export const assetUrl = (path) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'The Collections', href: '#collections' },
@@ -14,7 +17,7 @@ export const COLLECTIONS = [
     group: 'Heritage Silks',
     shortDescription:
       'Traditional Maharashtrian elegance, intricate brocade and occasion-worthy drapes.',
-    image: '/images/collection-paithani.jpg',
+    image: assetUrl('images/collection-paithani.jpg'),
     editorialNote:
       'Celebrated across Maharashtra for its luminous mulberry silk body and hand-woven peacock, lotus, and muniya motifs along the pallu — a quintessential heirloom for Kolhapur weddings and milestone celebrations.',
     highlights: ['Hand-woven silk & zari aesthetic', 'Iconic pallu artistry', 'Bridal & ceremonial drapes'],
@@ -26,7 +29,7 @@ export const COLLECTIONS = [
     name: 'Pure Silk Patola',
     group: 'Heritage Silks',
     shortDescription: 'Distinctive silk traditions and rich patterns.',
-    image: '/images/collection-patola.jpg',
+    image: assetUrl('images/collection-patola.jpg'),
     editorialNote:
       'Recognised for crisp geometric symmetry, jewel-toned depth, and heirloom textile geometry. Curated for women who gravitate toward timeless craft and quiet distinction.',
     highlights: ['Double-ikat inspired geometry', 'Rich jewel & earthy palette', 'Statement heirloom character'],
@@ -38,7 +41,7 @@ export const COLLECTIONS = [
     name: 'Uppada Silk',
     group: 'Heritage Silks',
     shortDescription: 'Refined silk drapes with graceful textures.',
-    image: '/images/collection-uppada.jpg',
+    image: assetUrl('images/collection-uppada.jpg'),
     editorialNote:
       'Featherlight pure silk prized for its supple fall, delicate jamdani-style motifs, and luminous muted sheen — effortless from sunlit afternoon ceremonies to evening receptions.',
     highlights: ['Featherlight fluid drape', 'Delicate zari & floral accents', 'Luminous muted palette'],
@@ -50,7 +53,7 @@ export const COLLECTIONS = [
     name: 'Kanjivaram',
     group: 'Heritage Silks',
     shortDescription: 'Timeless South Indian silk and traditional elegance.',
-    image: '/images/collection-kanjivaram.jpg',
+    image: assetUrl('images/collection-kanjivaram.jpg'),
     editorialNote:
       'Substantial mulberry silk defined by temple borders, contrasting korvai edges, and rich antique gold zari. Curated in deep plums, wine burgundies, and classic bridal tones.',
     highlights: ['Rich mulberry silk weight', 'Traditional temple & korvai borders', 'Heirloom wedding presence'],
@@ -62,7 +65,7 @@ export const COLLECTIONS = [
     name: 'Banarasi Silk Organza',
     group: 'Sheer & Organza',
     shortDescription: 'Light, luminous and luxurious occasion wear.',
-    image: '/images/collection-banarasi-organza.jpg',
+    image: assetUrl('images/collection-banarasi-organza.jpg'),
     editorialNote:
       'Translucent silk organza enriched with delicate floral kadhwa weaves and antique zari borders. Designed for graceful movement and sunlit celebratory elegance.',
     highlights: ['Sheer sculptural volume', 'Fine floral zari detailing', 'Effortless day-to-evening drape'],
@@ -74,7 +77,7 @@ export const COLLECTIONS = [
     name: 'Bandhej',
     group: 'Heritage Silks',
     shortDescription: 'Indian heritage, colour and textile artistry.',
-    image: '/images/collection-bandhej.jpg',
+    image: assetUrl('images/collection-bandhej.jpg'),
     editorialNote:
       'Celebrated tie-and-dye mastery on fluid gajji silk and georgette — bringing vibrant crimson, deep wine, and celebratory colour paired with classic zari borders.',
     highlights: ['Artisanal tie-dye rhythm', 'Rich celebratory hues', 'Fluid celebratory drape'],
@@ -86,7 +89,7 @@ export const COLLECTIONS = [
     name: 'Tissue, Chiffon & Organza',
     group: 'Sheer & Organza',
     shortDescription: 'Elegant, contemporary and festive drapes.',
-    image: '/images/collection-tissue-chiffon.jpg',
+    image: assetUrl('images/collection-tissue-chiffon.jpg'),
     editorialNote:
       'Airy metallic tissue, whisper-soft chiffon, and modern organza silhouettes in champagne, ivory, and rose-gold tones — curated for understated evening glamour.',
     highlights: ['Whisper-light texture', 'Soft champagne & metallic sheen', 'Contemporary scalloped borders'],
@@ -99,7 +102,7 @@ export const COLLECTIONS = [
     group: 'Ensembles',
     shortDescription:
       'Curated ethnic ensembles, beautiful fabrics and thoughtful detailing.',
-    image: '/images/collection-suits.jpg',
+    image: assetUrl('images/collection-suits.jpg'),
     editorialNote:
       'Chanderi silks, hand-finished dupattas, and refined unstitched sets selected for personal tailoring — balancing everyday poise with festive grace.',
     highlights: ['Bespoke tailoring potential', 'Coordinated silk & organza dupattas', 'Refined neck & border craft'],
@@ -112,7 +115,7 @@ export const COLLECTIONS = [
     group: 'Ensembles',
     shortDescription:
       'Modern silhouettes for weddings, celebrations and festive occasions.',
-    image: '/images/collection-contemporary.jpg',
+    image: assetUrl('images/collection-contemporary.jpg'),
     editorialNote:
       'Sculpted pre-draped silhouettes, modern cape ensembles, and fusion eveningwear designed for women seeking effortless movement with unmistakable Indian grace.',
     highlights: ['Architectural modern silhouettes', 'Cocktail & reception ready', 'Refined contemporary detailing'],
@@ -135,7 +138,7 @@ export const OCCASIONS = [
     description:
       'From intimate rituals to grand pheras, discover heirloom silks and luminous drapes that honour the spirit of Indian weddings.',
     recommendedWeaves: ['Paithani', 'Kanjivaram', 'Pure Silk Patola'],
-    image: '/images/occasion-bridal.jpg',
+    image: assetUrl('images/occasion-bridal.jpg'),
   },
   {
     id: 'bridal-trousseau',
@@ -144,7 +147,7 @@ export const OCCASIONS = [
     description:
       'A personal selection of keepsake sarees and festive ensembles chosen to carry grace, warmth, and meaning beyond the wedding day.',
     recommendedWeaves: ['Paithani', 'Kanjivaram', 'Bandhej'],
-    image: '/images/collection-paithani.jpg',
+    image: assetUrl('images/collection-paithani.jpg'),
   },
   {
     id: 'festive-gatherings',
@@ -153,7 +156,7 @@ export const OCCASIONS = [
     description:
       'Light-catching tissues, Banarasi organzas, and rich Bandhej tones tailored for Diwali soirées, pujas, and seasonal celebrations.',
     recommendedWeaves: ['Banarasi Silk Organza', 'Tissue, Chiffon & Organza', 'Bandhej'],
-    image: '/images/occasion-festive.jpg',
+    image: assetUrl('images/occasion-festive.jpg'),
   },
   {
     id: 'family-celebrations',
@@ -162,7 +165,7 @@ export const OCCASIONS = [
     description:
       'Graceful silhouettes suited for engagements, anniversaries, naming ceremonies, and treasured milestones shared at home.',
     recommendedWeaves: ['Uppada Silk', 'Pure Silk Patola', 'Suits & Dress Materials'],
-    image: '/images/collection-uppada.jpg',
+    image: assetUrl('images/collection-uppada.jpg'),
   },
   {
     id: 'bridesmaids-special',
@@ -171,7 +174,7 @@ export const OCCASIONS = [
     description:
       'Contemporary drapes, fluid chiffons, and modern occasion ensembles that move seamlessly from sangeet nights to reception dinners.',
     recommendedWeaves: ['Contemporary Occasion Wear', 'Tissue, Chiffon & Organza', 'Banarasi Silk Organza'],
-    image: '/images/collection-contemporary.jpg',
+    image: assetUrl('images/collection-contemporary.jpg'),
   },
   {
     id: 'everyday-elegance',
@@ -180,44 +183,44 @@ export const OCCASIONS = [
     description:
       'Refined Chanderi suits, soft Uppada weaves, and breathable ethnic ensembles crafted for women who appreciate understated beauty daily.',
     recommendedWeaves: ['Suits & Dress Materials', 'Uppada Silk'],
-    image: '/images/occasion-everyday.jpg',
+    image: assetUrl('images/occasion-everyday.jpg'),
   },
 ];
 
 export const INSTAGRAM_GALLERY = [
   {
     id: 'ig-1',
-    image: '/images/ig-1.jpg',
+    image: assetUrl('images/ig-1.jpg'),
     caption: 'Luminous gold zari border study — Concept editorial frame',
     aspect: 'tall',
   },
   {
     id: 'ig-2',
-    image: '/images/ig-2.jpg',
+    image: assetUrl('images/ig-2.jpg'),
     caption: 'Champagne organza in late afternoon light — Concept editorial frame',
     aspect: 'square',
   },
   {
     id: 'ig-3',
-    image: '/images/ig-3.jpg',
+    image: assetUrl('images/ig-3.jpg'),
     caption: 'Deep burgundy silk folds & heirloom texture — Concept editorial frame',
     aspect: 'square',
   },
   {
     id: 'ig-4',
-    image: '/images/ig-4.jpg',
+    image: assetUrl('images/ig-4.jpg'),
     caption: 'Curated boutique rail & warm brass accents — Concept visual',
     aspect: 'tall',
   },
   {
     id: 'ig-5',
-    image: '/images/ig-5.jpg',
+    image: assetUrl('images/ig-5.jpg'),
     caption: 'Festive dressing details in Kolhapur — Concept editorial frame',
     aspect: 'square',
   },
   {
     id: 'ig-6',
-    image: '/images/ig-6.jpg',
+    image: assetUrl('images/ig-6.jpg'),
     caption: 'The quiet poetry of Indian textiles — Concept editorial frame',
     aspect: 'square',
   },

@@ -6,7 +6,7 @@ import {
   MessageCircle,
   Navigation,
 } from 'lucide-react';
-import { BOUTIQUE_INFO } from '../data/boutiqueData';
+import { BOUTIQUE_INFO, assetUrl } from '../data/boutiqueData';
 import './VisitBoutique.css';
 
 export default function VisitBoutique({ onOpenPlaceholderInfo }) {
@@ -16,7 +16,7 @@ export default function VisitBoutique({ onOpenPlaceholderInfo }) {
         <div className="visit-media reveal">
           <div className="media-frame visit-frame">
             <img
-              src="/images/boutique-visit.jpg"
+              src={assetUrl('images/boutique-visit.jpg')}
               alt="Concept boutique interior corner featuring fluted teak cabinetry, travertine pedestal, and soft linen drapery"
               loading="lazy"
             />

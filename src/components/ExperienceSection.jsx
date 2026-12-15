@@ -1,4 +1,5 @@
 import React from 'react';
+import { assetUrl } from '../data/boutiqueData';
 import './ExperienceSection.css';
 
 export default function ExperienceSection() {
@@ -45,7 +46,7 @@ export default function ExperienceSection() {
           <div className="experience-visuals reveal">
             <div className="experience-main-frame media-frame">
               <img
-                src="/images/boutique-experience-1.jpg"
+                src={assetUrl('images/boutique-experience-1.jpg')}
                 alt="Minimalist luxury boutique interior concept with warm limewash walls, teak cabinetry, and silk sarees on brass rails"
                 loading="lazy"
               />
@@ -55,7 +56,7 @@ export default function ExperienceSection() {
             <div className="experience-sub-row">
               <div className="experience-sub-frame media-frame">
                 <img
-                  src="/images/boutique-experience-2.jpg"
+                  src={assetUrl('images/boutique-experience-2.jpg')}
                   alt="Hands adjusting antique gold zari pallu pleats of a plum and champagne silk saree"
                   loading="lazy"
                 />
@@ -64,7 +65,7 @@ export default function ExperienceSection() {
 
               <div className="experience-sub-frame media-frame">
                 <img
-                  src="/images/experience-textile-detail.jpg"
+                  src={assetUrl('images/experience-textile-detail.jpg')}
                   alt="Close-up detail of woven silk brocade and antique gold zari border"
                   loading="lazy"
                 />

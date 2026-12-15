@@ -1,4 +1,5 @@
 import React from 'react';
+import { assetUrl } from '../data/boutiqueData';
 import EkamCrest from './EkamCrest';
 import './PhilosophySection.css';
 
@@ -40,7 +41,7 @@ export default function PhilosophySection() {
         <div className="philosophy-visual reveal">
           <div className="media-frame philosophy-frame">
             <img
-              src="/images/philosophy-editorial.jpg"
+              src={assetUrl('images/philosophy-editorial.jpg')}
               alt="Woman in an ivory and antique gold handloom silk organza saree framed beneath a sunlit sandstone archway"
               loading="lazy"
             />

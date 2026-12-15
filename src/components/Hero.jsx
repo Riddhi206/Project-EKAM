@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowDown } from 'lucide-react';
+import { assetUrl } from '../data/boutiqueData';
 import './Hero.css';
 
 export default function Hero() {
@@ -7,7 +8,7 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="hero-media">
         <img
-          src="/images/hero-editorial.jpg"
+          src={assetUrl('images/hero-editorial.jpg')}
           alt="Editorial fashion model wearing a deep burgundy and antique gold silk handloom saree in a heritage sandstone courtyard"
           className="hero-image"
         />

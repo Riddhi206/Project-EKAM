@@ -1,5 +1,5 @@
 import React from 'react';
-import { BOUTIQUE_INFO } from '../data/boutiqueData';
+import { BOUTIQUE_INFO, assetUrl } from '../data/boutiqueData';
 import './BrandIntro.css';
 
 export default function BrandIntro() {
@@ -9,7 +9,7 @@ export default function BrandIntro() {
         <div className="brand-intro-media reveal">
           <div className="media-frame brand-intro-frame">
             <img
-              src="/images/brand-intro.jpg"
+              src={assetUrl('images/brand-intro.jpg')}
               alt="Folded pure Indian handloom silk sarees in champagne ivory, plum, and antique gold zari resting on travertine stone"
               loading="lazy"
             />
