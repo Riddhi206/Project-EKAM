@@ -2,7 +2,7 @@
 
 A digital brand experience and concept proposal website created for **EKAM**, a curated women's ethnic wear boutique in **Rajarampuri, Kolhapur, Maharashtra, India** (opened 1 November 2026).
 
-Live Preview (GitHub Pages): [https://riddhi206.github.io/Project-EKAM/](https://riddhi206.github.io/Project-EKAM/)
+Live Pre-view (GitHub Pages): [https://riddhi206.github.io/Project-EKAM/](https://riddhi206.github.io/Project-EKAM/)
 
 ---
 
